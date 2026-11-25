@@ -885,8 +885,18 @@ character.attacks.forEach(attack => {
             attack.range
         );
 
+    const accuracyString =
+    accuracyBonus > 0
+        ? `${primary} + ${secondary} + ${accuracyBonus}`
+        : `${primary} + ${secondary}`;
+
+    const bonusString =
+    damageBonus > 0
+        ? ` + ${damageBonus}`
+        : "";
+    
     li.textContent =
-    `${icon} ${attack.name} •【${primary} + ${secondary} + ${accuracyBonus}】•【HR + ${damageBonus}】 physical damage`;
+    `${icon} ${attack.name} •【${accuracyString}】•【HR${bonusString}】 physical damage`;
 
     attacksList.appendChild(li);
 
