@@ -372,6 +372,15 @@ ul {
     flex-shrink: 0;
 }
 
+.attackRow .attackCondition {
+
+    width: 160px;
+
+    margin-bottom: 0;
+
+    flex-shrink: 0;
+}
+
 .deleteAttackBtn {
 
     width: auto;
@@ -417,18 +426,4 @@ ul {
     text-align: center;
 
     margin-bottom: 0;
-}
-
-.attackRange {
-
-    width: 90px;
-
-    flex-shrink: 0;
-}
-
-.attackCondition {
-
-    width: 140px;
-
-    flex-shrink: 0;
 }
