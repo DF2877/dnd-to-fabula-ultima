@@ -418,3 +418,17 @@ ul {
 
     margin-bottom: 0;
 }
+
+.attackRange {
+
+    width: 90px;
+
+    flex-shrink: 0;
+}
+
+.attackCondition {
+
+    width: 140px;
+
+    flex-shrink: 0;
+}
