@@ -423,6 +423,8 @@ function addAttackInput() {
     
     attackDiv.innerHTML = `
 
+    <label>Attack</label>
+
     <div class="attackRow">
 
         <input
@@ -432,13 +434,30 @@ function addAttackInput() {
 
         <select class="attackRange">
 
-            <option value="melee">
-                Melee
-            </option>
+            <option value="melee">Melee</option>
+            <option value="ranged">Ranged</option>
 
-            <option value="ranged">
-                Ranged
-            </option>
+        </select>
+
+        <select class="attackCondition">
+
+            <option value="">No Condition</option>
+
+            <option value="Blinded">Blinded</option>
+            <option value="Charmed">Charmed</option>
+            <option value="Deafened">Deafened</option>
+            <option value="Frightened">Frightened</option>
+            <option value="Grappled">Grappled</option>
+            <option value="Incapacitated">Incapacitated</option>
+            <option value="Invisible">Invisible</option>
+            <option value="Paralyzed">Paralyzed</option>
+            <option value="Petrified">Petrified</option>
+            <option value="Poisoned">Poisoned</option>
+            <option value="Prone">Prone</option>
+            <option value="Restrained">Restrained</option>
+            <option value="Stunned">Stunned</option>
+            <option value="Unconscious">Unconscious</option>
+            <option value="Exhaustion">Exhaustion</option>
 
         </select>
 
