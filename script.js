@@ -974,7 +974,7 @@ character.attacks.forEach(attack => {
 
     `•【${accuracyString}】` +
 
-    `•【HR + ${bonusString}】 physical damage` +
+    `•【HR${bonusString}】 physical damage` +
 
     `${conditionText[attack.condition]}`;
 
