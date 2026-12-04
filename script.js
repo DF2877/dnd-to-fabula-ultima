@@ -857,6 +857,11 @@ document
         .querySelector(".attackRange")
         .value;
 
+        const condition =
+    attackDiv
+        .querySelector(".attackCondition")
+        .value;
+
         character.attacks.push({
 
     id: Number(
@@ -865,7 +870,9 @@ document
 
     name: name,
 
-    range: range
+    range: range,
+
+    condition: condition
 
 });
 
