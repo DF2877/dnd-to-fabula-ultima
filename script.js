@@ -449,7 +449,6 @@ function addAttackInput() {
             <option value="Frightened">Frightened</option>
             <option value="Grappled">Grappled</option>
             <option value="Incapacitated">Incapacitated</option>
-            <option value="Invisible">Invisible</option>
             <option value="Paralyzed">Paralyzed</option>
             <option value="Petrified">Petrified</option>
             <option value="Poisoned">Poisoned</option>
