@@ -471,8 +471,6 @@ function addAttackInput() {
     
     attackDiv.innerHTML = `
 
-    <label>Attack</label>
-
     <div class="attackRow">
 
         <input
