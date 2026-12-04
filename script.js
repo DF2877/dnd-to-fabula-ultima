@@ -59,6 +59,54 @@ document
 
     });
 
+const conditionText = {
+
+    "": "",
+
+    "Blinded":
+        " and target suffers Blinded.",
+
+    "Charmed":
+        " and target suffers Charmed. A charmed creature can’t attack the charmer or target the charmer with harmful abilities or magical effects.",
+
+    "Deafened":
+        " and target suffers Deafened.",
+
+    "Frightened":
+        " and target suffers Shaken.",
+
+    "Grappled":
+        " and target suffers Grappled.",
+
+    "Incapacitated":
+        " and target suffers Incapacitated.",
+
+    "Paralyzed":
+        " and target suffers Paralyzed.",
+
+    "Petrified":
+        " and target suffers Petrified.",
+
+    "Poisoned":
+        " and target suffers Poisoned.",
+
+    "Prone":
+        " and target suffers Slow.",
+
+    "Restrained":
+        " and target suffers Slow.",
+
+    "Stunned":
+        " and target suffers Dazed.",
+
+    "Unconscious":
+        " and target suffers Unconscious.",
+
+    "Exhaustion":
+        " and target suffers Weak."
+
+};
+
 const affinityText = {
     "-1": "VU",
     "0": "",
@@ -921,7 +969,15 @@ character.attacks.forEach(attack => {
         : "";
     
     li.textContent =
-    `${icon} ${attack.name} •【${accuracyString}】•【HR${bonusString}】 physical damage`;
+
+    `${icon} ${attack.name} ` +
+
+    `•【${accuracyString}】` +
+
+    `•【HR + ${bonusString}】 physical damage` +
+
+    `${conditionText[attack.condition]}`;
+
 
     attacksList.appendChild(li);
 
