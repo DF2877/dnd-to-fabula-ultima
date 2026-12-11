@@ -538,7 +538,7 @@ function addAttackInput() {
 `;
 
     attackDiv
-    .querySelectorAll("input, select","textarea")
+    .querySelectorAll("input, select, textarea")
     .forEach(control => {
 
         const eventType =
