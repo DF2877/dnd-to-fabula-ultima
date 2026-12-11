@@ -59,6 +59,27 @@ document
 
     });
 
+const damageTypeMap = {
+
+    "bludgeoning": "physical",
+    "piercing": "physical",
+    "slashing": "physical",
+
+    "acid": "poison",
+    "cold": "ice",
+    "fire": "fire",
+    "force": "earth",
+    "lightning": "bolt",
+
+    "necrotic": "dark",
+    "poison": "poison",
+    "psychic": "dark",
+
+    "radiant": "light",
+    "thunder": "air"
+
+};
+
 const conditionText = {
 
     "": "",
@@ -519,16 +540,25 @@ function addAttackInput() {
         </select>
 
         <select class="attackElement">
-        <option value="physical">Physical</option>
-<option value="air">Air</option>
-<option value="bolt">Bolt</option>
-<option value="dark">Dark</option>
-<option value="earth">Earth</option>
-        <option value="fire">Fire</option>
-<option value="ice">Ice</option>
-<option value="light">Light</option>
-<option value="poison">Poison</option>
-    </select>
+
+    <option value="bludgeoning">Bludgeoning</option>
+    <option value="piercing">Piercing</option>
+    <option value="slashing">Slashing</option>
+
+    <option value="acid">Acid</option>
+    <option value="cold">Cold</option>
+    <option value="fire">Fire</option>
+    <option value="force">Force</option>
+    <option value="lightning">Lightning</option>
+
+    <option value="necrotic">Necrotic</option>
+    <option value="poison">Poison</option>
+    <option value="psychic">Psychic</option>
+
+    <option value="radiant">Radiant</option>
+    <option value="thunder">Thunder</option>
+
+</select>
     </div>
     
     <textarea
@@ -926,10 +956,13 @@ document
         .querySelector(".attackCondition")
         .value;
         
-        const element =
+        const damageType =
     attackDiv
         .querySelector(".attackElement")
         .value;
+
+const element =
+    damageTypeMap[damageType];
 
         const effects =
     attackDiv
