@@ -476,7 +476,7 @@ function addAttackInput() {
         <input
             type="text"
             class="attackName"
-            placeholder="Attack Name">
+            placeholder="Attack or Cantrip Name">
 
         <select class="attackRange">
 
@@ -516,6 +516,18 @@ function addAttackInput() {
             <option value="Exhaustion">Exhaustion</option>
 
         </select>
+
+        <select class="attackElement">
+        <option value="physical">Physical</option>
+<option value="air">Air</option>
+<option value="bolt">Bolt</option>
+<option value="dark">Dark</option>
+<option value="earth">Earth</option>
+        <option value="fire">Fire</option>
+<option value="ice">Ice</option>
+<option value="light">Light</option>
+<option value="poison">Poison</option>
+    </select>
     </div>
     
     <textarea
@@ -912,6 +924,11 @@ document
     attackDiv
         .querySelector(".attackCondition")
         .value;
+        
+        const element =
+    attackDiv
+        .querySelector(".attackElement")
+        .value;
 
         const effects =
     attackDiv
@@ -930,6 +947,8 @@ document
     range: range,
 
     condition: condition,
+
+    element: element,
 
     effects: effects
 
@@ -986,7 +1005,7 @@ character.attacks.forEach(attack => {
 
     `•【${accuracyString}】` +
 
-    `•【HR${bonusString}】 physical damage` +
+    `•【HR${bonusString}】 ${attack.element} damage` +
 
     `${conditionText[attack.condition]}`;
 
