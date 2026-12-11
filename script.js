@@ -1241,16 +1241,24 @@ character.mdef =
         break;
     }
 
-    if (fitA <= fitB) {
+    if (fitA < fitB) {
 
-        character.def += 2;
-        character.mdef += 1;
+    character.def += 2;
+    character.mdef += 1;
 
-    } else {
+} else if (fitB < fitA) {
 
-        character.def += 1;
-        character.mdef += 2;
-    }
+    character.def += 1;
+    character.mdef += 2;
+
+} else {
+
+    // Tie: prefer DEF
+
+    character.def += 2;
+    character.mdef += 1;
+
+}
 
     character.skillCount++;
 }
@@ -1297,16 +1305,24 @@ character.mdef =
         break;
     }
 
-    if (fitA <= fitB) {
+    if (fitA < fitB) {
 
-        character.def -= 2;
-        character.mdef -= 1;
+    character.def -= 2;
+    character.mdef -= 1;
 
-    } else {
+} else if (fitB < fitA) {
 
-        character.def -= 1;
-        character.mdef -= 2;
-    }
+    character.def -= 1;
+    character.mdef -= 2;
+
+} else {
+
+    // Tie: prefer higher DEF
+
+    character.def -= 1;
+    character.mdef -= 2;
+
+}
 
     character.skillBudget++;
 }
