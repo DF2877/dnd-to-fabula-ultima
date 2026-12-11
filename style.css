@@ -365,29 +365,23 @@ ul {
 
 .attackRow .attackRange {
 
-    width: 100px;
+    flex: 1;
 
     margin-bottom: 0;
-
-    flex-shrink: 0;
 }
 
 .attackRow .attackCondition {
 
-    width: 160px;
+    flex: 1;
 
     margin-bottom: 0;
-
-    flex-shrink: 0;
 }
 
 .attackRow .attackElement {
 
-    width: 160px;
+    flex: 1;
 
     margin-bottom: 0;
-
-    flex-shrink: 0;
 }
 
 .deleteAttackBtn {
