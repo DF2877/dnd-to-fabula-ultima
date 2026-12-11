@@ -64,46 +64,46 @@ const conditionText = {
     "": "",
 
     "Blinded":
-        " and target suffers Blinded.",
+        " and target suffers Blinded",
 
     "Charmed":
-        " and target suffers Charmed. A charmed creature can’t attack the charmer or target the charmer with harmful abilities or magical effects.",
+        " and target suffers Charmed. A charmed creature can’t attack the charmer or target the charmer with harmful abilities or magical effects",
 
     "Deafened":
-        " and target suffers Deafened.",
+        " and target suffers Deafened",
 
     "Frightened":
-        " and target suffers Shaken.",
+        " and target suffers Shaken",
 
     "Grappled":
-        " and target suffers Grappled.",
+        " and target suffers Grappled",
 
     "Incapacitated":
-        " and target suffers Incapacitated.",
+        " and target suffers Incapacitated",
 
     "Paralyzed":
-        " and target suffers Paralyzed.",
+        " and target suffers Paralyzed",
 
     "Petrified":
-        " and target suffers Petrified.",
+        " and target suffers Petrified",
 
     "Poisoned":
-        " and target suffers Poisoned.",
+        " and target suffers Poisoned",
 
     "Prone":
-        " and target suffers Slow.",
+        " and target suffers Slow",
 
     "Restrained":
-        " and target suffers Slow.",
+        " and target suffers Slow",
 
     "Stunned":
-        " and target suffers Dazed.",
+        " and target suffers Dazed",
 
     "Unconscious":
-        " and target suffers Unconscious.",
+        " and target suffers Unconscious",
 
     "Exhaustion":
-        " and target suffers Weak."
+        " and target suffers Weak"
 
 };
 
@@ -1008,7 +1008,7 @@ character.attacks.forEach(attack => {
 
     `•【HR${bonusString}】 ${attack.element} damage` +
 
-    `${conditionText[attack.condition]}`;
+    `${conditionText[attack.condition]}.`;
 
     if (attack.effects) {
 
