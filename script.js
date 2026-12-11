@@ -478,13 +478,6 @@ function addAttackInput() {
             class="attackName"
             placeholder="Attack or Cantrip Name">
 
-        <select class="attackRange">
-
-            <option value="melee">Melee</option>
-            <option value="ranged">Ranged</option>
-
-        </select>
-
         <button
             type="button"
             class="deleteAttackBtn">
@@ -496,6 +489,14 @@ function addAttackInput() {
     </div>
 
     <div class="attackRow">
+
+        <select class="attackRange">
+
+            <option value="melee">Melee</option>
+            <option value="ranged">Ranged</option>
+
+        </select>
+        
         <select class="attackCondition">
 
             <option value="">No Condition</option>
