@@ -381,6 +381,15 @@ ul {
     flex-shrink: 0;
 }
 
+.attackRow .attackElement {
+
+    width: 160px;
+
+    margin-bottom: 0;
+
+    flex-shrink: 0;
+}
+
 .deleteAttackBtn {
 
     width: auto;
