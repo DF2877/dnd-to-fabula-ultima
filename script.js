@@ -485,6 +485,17 @@ function addAttackInput() {
 
         </select>
 
+        <button
+            type="button"
+            class="deleteAttackBtn">
+
+            Delete
+
+        </button>
+
+    </div>
+
+    <div class="attackRow">
         <select class="attackCondition">
 
             <option value="">No Condition</option>
@@ -505,21 +516,16 @@ function addAttackInput() {
             <option value="Exhaustion">Exhaustion</option>
 
         </select>
-
-        <button
-            type="button"
-            class="deleteAttackBtn">
-
-            Delete
-
-        </button>
-
     </div>
-
+    
+    <textarea
+        class="attackEffects"
+        placeholder="Additional effects or flavor text">
+    </textarea>
 `;
 
     attackDiv
-    .querySelectorAll("input, select")
+    .querySelectorAll("input, select","textarea")
     .forEach(control => {
 
         const eventType =
@@ -907,6 +913,12 @@ document
         .querySelector(".attackCondition")
         .value;
 
+        const effects =
+    attackDiv
+        .querySelector(".attackEffects")
+        .value
+        .trim();
+
         character.attacks.push({
 
     id: Number(
@@ -917,7 +929,9 @@ document
 
     range: range,
 
-    condition: condition
+    condition: condition,
+
+    effects: effects
 
 });
 
@@ -976,6 +990,12 @@ character.attacks.forEach(attack => {
 
     `${conditionText[attack.condition]}`;
 
+    if (attack.effects) {
+
+    li.textContent +=
+        ` ${attack.effects}`;
+
+}
 
     attacksList.appendChild(li);
 
