@@ -1255,6 +1255,62 @@ character.mdef =
     character.skillCount++;
 }
 
+    while (0 > character.skillBudget && character.def > 2 && character.mdef > 2) {
+
+    const currentFit =
+        Math.abs(
+            character.def -
+            character.idealDef
+        )
+        +
+        Math.abs(
+            character.mdef -
+            character.idealMDef
+        );
+
+    const fitA =
+        Math.abs(
+            character.def - 2 -
+            character.idealDef
+        )
+        +
+        Math.abs(
+            character.mdef - 1 -
+            character.idealMDef
+        );
+
+    const fitB =
+        Math.abs(
+            character.def - 1 -
+            character.idealDef
+        )
+        +
+        Math.abs(
+            character.mdef - 2 -
+            character.idealMDef
+        );
+
+    const bestNewFit =
+        Math.min(fitA, fitB);
+
+    if (bestNewFit >= currentFit) {
+        break;
+    }
+
+    if (fitA <= fitB) {
+
+        character.def -= 2;
+        character.mdef -= 1;
+
+    } else {
+
+        character.def -= 1;
+        character.mdef -= 2;
+    }
+
+    character.skillBudget++;
+}
+
     document.getElementById("defValue")
     .textContent =
     Math.round(character.def);
@@ -1299,6 +1355,33 @@ document.getElementById("mdefValue")
 
     character.skillCount++;
 
+}
+
+    while (
+    character.skillBudget < 0
+    &&
+    character.hp - 10 > 0
+) {
+
+    const currentDistance =
+        Math.abs(
+            character.hp -
+            character.idealHp
+        );
+
+    const newDistance =
+        Math.abs(
+            (character.hp - 10) -
+            character.idealHp
+        );
+
+    if (newDistance >= currentDistance) {
+        break;
+    }
+
+    character.hp -= 10;
+
+    character.skillBudget++;
 }
 
 character.mp =
