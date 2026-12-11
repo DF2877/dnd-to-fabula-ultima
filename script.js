@@ -644,6 +644,25 @@ function calculateSkillBudget() {
 
     }
 
+    const physicalAffinity =
+    character.affinities.physical;
+
+if (physicalAffinity === 1) {
+
+    budget -= 1;
+
+}
+else if (physicalAffinity === 2) {
+
+    budget -= 2;
+
+}
+else if (physicalAffinity === 3) {
+
+    budget -= 4;
+
+}
+
     return budget;
 
 }
